@@ -247,6 +247,14 @@
       "filename": "podcast-2026-11-12.mp3",
       "summary": "CalPrivacy fines FedEx $2.975M for ignoring Global Privacy Control, FedRAMP RFC windows close 17 and 19 November, China's CAC unifies AI and blockchain filings, FinCEN cuts MEXC Global off from US institutions, and the EU tables its Digital Fairness Act.",
       "show_notes_html": "show-notes/podcast-2026-11-12.html"
+    },
+    {
+      "number": 46,
+      "title": "Episode 46: HIPAA Access Clock Cut to 15 Days",
+      "date": "2026-11-19",
+      "filename": "podcast-2026-11-19.mp3",
+      "summary": "HHS finalizes the HIPAA Privacy Rule overhaul with a 15-day access clock, CISA 2015 protections face an 11 December cliff, Italy fines Meta \u20ac805M, GM pays $220M to 36 attorneys general over driving data, and Ireland fines Tinder's operator \u20ac11M.",
+      "show_notes_html": "show-notes/podcast-2026-11-19.html"
     }
   ]
 }

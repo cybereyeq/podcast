@@ -20,7 +20,22 @@
 </itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 12 Nov 2026 12:18:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 19 Nov 2026 12:19:56 +0000</lastBuildDate>
+<item>
+<title>Episode 46: HIPAA Access Clock Cut to 15 Days</title>
+<itunes:title>Episode 46: HIPAA Access Clock Cut to 15 Days</itunes:title>
+<itunes:episode>46</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://cybereyeq.github.io/podcast/episodes/podcast-2026-11-19.mp3" length="8751405" type="audio/mpeg"/>
+<guid isPermaLink="false">cybereyeq-podcast-ep-046</guid>
+<itunes:duration>00:09:07</itunes:duration>
+<itunes:summary>HHS finalizes the HIPAA Privacy Rule overhaul with a 15-day access clock, CISA 2015 protections face an 11 December cliff, Italy fines Meta €805M, GM pays $220M to 36 attorneys general over driving data, and Ireland fines Tinder's operator €11M.</itunes:summary>
+<description>HHS finalizes the HIPAA Privacy Rule overhaul with a 15-day access clock, CISA 2015 protections face an 11 December cliff, Italy fines Meta €805M, GM pays $220M to 36 attorneys general over driving data, and Ireland fines Tinder's operator €11M.</description>
+<content:encoded><![CDATA[HHS finalizes the HIPAA Privacy Rule overhaul with a 15-day access clock, CISA 2015 protections face an 11 December cliff, Italy fines Meta €805M, GM pays $220M to 36 attorneys general over driving data, and Ireland fines Tinder's operator €11M.]]></content:encoded>
+<itunes:image href="https://cybereyeq.github.io/podcast/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 45: FedEx Fined Over Ignored Privacy Signals</title>
 <itunes:title>Episode 45: FedEx Fined Over Ignored Privacy Signals</itunes:title>
