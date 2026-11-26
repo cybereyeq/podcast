@@ -20,7 +20,22 @@
 </itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 19 Nov 2026 12:19:56 +0000</lastBuildDate>
+<lastBuildDate>Thu, 26 Nov 2026 12:21:49 +0000</lastBuildDate>
+<item>
+<title>Episode 47: FinCEN Moves BSA Filings to 30 December</title>
+<itunes:title>Episode 47: FinCEN Moves BSA Filings to 30 December</itunes:title>
+<itunes:episode>47</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://cybereyeq.github.io/podcast/episodes/podcast-2026-11-26.mp3" length="9553965" type="audio/mpeg"/>
+<guid isPermaLink="false">cybereyeq-podcast-ep-047</guid>
+<itunes:duration>00:09:57</itunes:duration>
+<itunes:summary>FinCEN gives Secure Data Transfer Mode filers until 30 December after a filing-channel disruption, Chile moves its new data protection law to 15 October 2027, CMS sets 2028 Medicare prices for 13 drugs, NYDFS takes $6.75M from Rocket Mortgage and Mr. Cooper, and the CNIL fines a life insurer €5M over clear-text passwords.</itunes:summary>
+<description>FinCEN gives Secure Data Transfer Mode filers until 30 December after a filing-channel disruption, Chile moves its new data protection law to 15 October 2027, CMS sets 2028 Medicare prices for 13 drugs, NYDFS takes $6.75M from Rocket Mortgage and Mr. Cooper, and the CNIL fines a life insurer €5M over clear-text passwords.</description>
+<content:encoded><![CDATA[FinCEN gives Secure Data Transfer Mode filers until 30 December after a filing-channel disruption, Chile moves its new data protection law to 15 October 2027, CMS sets 2028 Medicare prices for 13 drugs, NYDFS takes $6.75M from Rocket Mortgage and Mr. Cooper, and the CNIL fines a life insurer €5M over clear-text passwords.]]></content:encoded>
+<itunes:image href="https://cybereyeq.github.io/podcast/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 46: HIPAA Access Clock Cut to 15 Days</title>
 <itunes:title>Episode 46: HIPAA Access Clock Cut to 15 Days</itunes:title>
