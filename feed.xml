@@ -20,7 +20,22 @@
 </itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 26 Nov 2026 12:21:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 12:20:19 +0000</lastBuildDate>
+<item>
+<title>Episode 48: Threat-Sharing Shield Ends 11 December</title>
+<itunes:title>Episode 48: Threat-Sharing Shield Ends 11 December</itunes:title>
+<itunes:episode>48</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://cybereyeq.github.io/podcast/episodes/podcast-2026-12-03.mp3" length="8148141" type="audio/mpeg"/>
+<guid isPermaLink="false">cybereyeq-podcast-ep-048</guid>
+<itunes:duration>00:08:29</itunes:duration>
+<itunes:summary>CISA 2015's threat-sharing protections lapse on 11 December unless Congress acts, and Australia's Children's Online Privacy Code is due 10 December. Plus the EU's AI nudification-ban guidance, California's $5.65M opt-out sweep, Ofcom's age-check fines and a correction to episode 47.</itunes:summary>
+<description>CISA 2015's threat-sharing protections lapse on 11 December unless Congress acts, and Australia's Children's Online Privacy Code is due 10 December. Plus the EU's AI nudification-ban guidance, California's $5.65M opt-out sweep, Ofcom's age-check fines and a correction to episode 47.</description>
+<content:encoded><![CDATA[CISA 2015's threat-sharing protections lapse on 11 December unless Congress acts, and Australia's Children's Online Privacy Code is due 10 December. Plus the EU's AI nudification-ban guidance, California's $5.65M opt-out sweep, Ofcom's age-check fines and a correction to episode 47.]]></content:encoded>
+<itunes:image href="https://cybereyeq.github.io/podcast/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 47: FinCEN Moves BSA Filings to 30 December</title>
 <itunes:title>Episode 47: FinCEN Moves BSA Filings to 30 December</itunes:title>
