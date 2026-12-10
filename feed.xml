@@ -20,7 +20,22 @@
 </itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 03 Dec 2026 12:20:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:19:15 +0000</lastBuildDate>
+<item>
+<title>Episode 49: AWS and Azure Become EU Cloud Gatekeepers</title>
+<itunes:title>Episode 49: AWS and Azure Become EU Cloud Gatekeepers</itunes:title>
+<itunes:episode>49</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://cybereyeq.github.io/podcast/episodes/podcast-2026-12-10.mp3" length="6942381" type="audio/mpeg"/>
+<guid isPermaLink="false">cybereyeq-podcast-ep-049</guid>
+<itunes:duration>00:07:14</itunes:duration>
+<itunes:summary>The EU designates AWS and Azure as the first Digital Markets Act cloud gatekeepers, starting a six-month compliance clock, while CISA 2015's threat-sharing shield runs out on 11 December. Plus FedRAMP's 17 December data call, Australia's first under-16 fine and new automated-decision duties, the UK's under-16 rule and an SEC ramp-and-dump sweep.</itunes:summary>
+<description>The EU designates AWS and Azure as the first Digital Markets Act cloud gatekeepers, starting a six-month compliance clock, while CISA 2015's threat-sharing shield runs out on 11 December. Plus FedRAMP's 17 December data call, Australia's first under-16 fine and new automated-decision duties, the UK's under-16 rule and an SEC ramp-and-dump sweep.</description>
+<content:encoded><![CDATA[The EU designates AWS and Azure as the first Digital Markets Act cloud gatekeepers, starting a six-month compliance clock, while CISA 2015's threat-sharing shield runs out on 11 December. Plus FedRAMP's 17 December data call, Australia's first under-16 fine and new automated-decision duties, the UK's under-16 rule and an SEC ramp-and-dump sweep.]]></content:encoded>
+<itunes:image href="https://cybereyeq.github.io/podcast/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 48: Threat-Sharing Shield Ends 11 December</title>
 <itunes:title>Episode 48: Threat-Sharing Shield Ends 11 December</itunes:title>
