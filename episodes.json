@@ -279,6 +279,14 @@
       "filename": "podcast-2026-12-10.mp3",
       "summary": "The EU designates AWS and Azure as the first Digital Markets Act cloud gatekeepers, starting a six-month compliance clock, while CISA 2015's threat-sharing shield runs out on 11 December. Plus FedRAMP's 17 December data call, Australia's first under-16 fine and new automated-decision duties, the UK's under-16 rule and an SEC ramp-and-dump sweep.",
       "show_notes_html": "show-notes/podcast-2026-12-10.html"
+    },
+    {
+      "number": 50,
+      "title": "Episode 50: EU Passes New Payment Fraud Refund Rules",
+      "date": "2026-12-17",
+      "filename": "podcast-2026-12-17.mp3",
+      "summary": "The European Parliament gives final approval to payment rules that will make providers refund customers tricked by fake bank calls. Also: CISA 2015 threat-sharing protections run to 19 March 2027, three New York AI bills need a decision by 19 December, and US regulators finalize Basel III.",
+      "show_notes_html": "show-notes/podcast-2026-12-17.html"
     }
   ]
 }

@@ -20,7 +20,22 @@
 </itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
-<lastBuildDate>Thu, 10 Dec 2026 12:19:15 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:23:34 +0000</lastBuildDate>
+<item>
+<title>Episode 50: EU Passes New Payment Fraud Refund Rules</title>
+<itunes:title>Episode 50: EU Passes New Payment Fraud Refund Rules</itunes:title>
+<itunes:episode>50</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<enclosure url="https://cybereyeq.github.io/podcast/episodes/podcast-2026-12-17.mp3" length="10297773" type="audio/mpeg"/>
+<guid isPermaLink="false">cybereyeq-podcast-ep-050</guid>
+<itunes:duration>00:10:44</itunes:duration>
+<itunes:summary>The European Parliament gives final approval to payment rules that will make providers refund customers tricked by fake bank calls. Also: CISA 2015 threat-sharing protections run to 19 March 2027, three New York AI bills need a decision by 19 December, and US regulators finalize Basel III.</itunes:summary>
+<description>The European Parliament gives final approval to payment rules that will make providers refund customers tricked by fake bank calls. Also: CISA 2015 threat-sharing protections run to 19 March 2027, three New York AI bills need a decision by 19 December, and US regulators finalize Basel III.</description>
+<content:encoded><![CDATA[The European Parliament gives final approval to payment rules that will make providers refund customers tricked by fake bank calls. Also: CISA 2015 threat-sharing protections run to 19 March 2027, three New York AI bills need a decision by 19 December, and US regulators finalize Basel III.]]></content:encoded>
+<itunes:image href="https://cybereyeq.github.io/podcast/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 49: AWS and Azure Become EU Cloud Gatekeepers</title>
 <itunes:title>Episode 49: AWS and Azure Become EU Cloud Gatekeepers</itunes:title>
